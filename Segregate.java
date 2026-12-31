@@ -14,7 +14,10 @@ public class Segregate{
   for(int i=0;i<numOfZeros;i++){  // Fill the beginning of the array with 0s
     arr[i]=0;
   }
-  for(int i=numOfZeros;i<numOfZeros+numOfOnes;i++){  // Fill the rest of the array with 1s
+  for(int i=numOfZeros;i<arr.length;i++){  // Fill the rest of the array with 1s when the number of 
+  
+  
+
     arr[i]=1;
   }
 
